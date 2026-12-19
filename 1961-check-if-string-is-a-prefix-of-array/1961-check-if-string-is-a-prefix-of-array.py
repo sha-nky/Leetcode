@@ -6,5 +6,8 @@ class Solution:
             f += string
             if f == s:
                 return True
+            
+            if len(f) > len(s):
+                return False
         
         return False
